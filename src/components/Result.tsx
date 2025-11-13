@@ -106,7 +106,7 @@ export const Result = ({ imcResult }: ResultProps) => {
                 return (
                     <div
                         key={item.id}
-                        className={`border-2 p-5 rounded-md transition-shadow ${colorStyles[item.color]
+                        className={`border-2 p-5 rounded-md transition-shadow flex flex-col justify-center items-center ${colorStyles[item.color]
                             } ${showResult ? "shadow-xl" : "shadow-sm"}`}
                     >
                         <Image

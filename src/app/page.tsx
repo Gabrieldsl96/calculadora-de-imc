@@ -11,7 +11,7 @@ const HomePage = () => {
     return (
         <>
             <Header />
-            <div className="flex justify-between w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col md:flex-row justify-between w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex-1">
                     <Calculate onResultChange={setImcResult} />
                 </div>
