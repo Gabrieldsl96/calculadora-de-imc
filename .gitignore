@@ -23,7 +23,9 @@
 # misc
 .DS_Store
 *.pem
-.cursor
+
+# cursor
+/.cursor/
 
 # debug
 npm-debug.log*
