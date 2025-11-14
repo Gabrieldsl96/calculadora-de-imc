@@ -2,7 +2,7 @@
 
 Uma aplicação web moderna para calcular o Índice de Massa Corporal (IMC) construída com Next.js, React e TypeScript. Este projeto permite calcular seu IMC de forma rápida e visualizar em qual categoria você se encontra.
 
-🔗 **[Acesse o site aqui](https://calculadora-de-imc-ten-kappa.vercel.app/)**
+🔗 **[Acesse o site aqui](https://calculadora-imc.gbcmtecnologia.com.br/)**
 
 ## ✨ Funcionalidades
 
